@@ -1,0 +1,14 @@
+# [IA] registro 3
+# Manipulação e estruturação de dados (Frentes 1, 2 e 3)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Pré-processamento, escalonamento e seleção de atributos (Frentes 2 e 3)
+scikit-learn>=1.3.0
+
+# Visualização e análise exploratória (Notebooks das Frentes 1 e 2)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Interface interativa / Dashboard (Frente 4)
+streamlit>=1.30.0
