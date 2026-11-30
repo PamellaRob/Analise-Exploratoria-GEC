@@ -1,2 +1,2 @@
 # Analise-Exploratoria-GEC
-Projeto acadêmico de Ciência de Dados
+Projeto acadêmico de Ciência de Dados.
