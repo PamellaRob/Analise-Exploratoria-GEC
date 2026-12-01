@@ -12,7 +12,7 @@
 
 ## 🔗 Links importantes
 
-- 🚀 **Painel publicado (Streamlit Community Cloud):** `<FALTA AINDA>`
+- 🚀 **Painel publicado (Streamlit Community Cloud):** https://cyqd47lu72r5g2pyxkyhmj.streamlit.app/
 - 📦 **Base de dados (Kaggle):** https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 - 📄 **Relatório final (PDF):** `docs/Relatório_CD_3AVA.pdf`
 - 📖 **Dicionário de dados (Anexo C):** `docs/dicionario_dados.md`
